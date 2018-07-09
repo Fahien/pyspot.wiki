@@ -1,6 +1,3 @@
-
-# Introduction
-
 Let us consider a [Game Loop](http://gameprogrammingpatterns.com/game-loop.html) pattern like this:
 
 ```c
