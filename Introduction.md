@@ -48,7 +48,7 @@ so, in this specific case, we need to construct a tuple containing a single pyth
 ```c
 pst::String name { "Amrik" };
 pst::Tuple args { name };
-pst::Object result { hello.Invoke("say_hello_to", args) };
+pst::Object result { hello.Invoke( "say_hello_to", args ) };
 ```
 
 As you may already have noticed, the return type of a python function is a `pyspot::Object` (aka python object handle). It is up to you to know the exact type returned by a specific python method, and reinterpret the result in the right way.
@@ -65,12 +65,12 @@ CLOUD_Y    = 128.0
 GROUND_Y   =   0.0
 DROP_SPEED =  42.0
 
-def init(drop):
+def init( drop ):
 	drop.transform.position.y = CLOUD_Y
 
-def update(drop, delta):
+def update( drop, delta ):
 	drop.transform.position.y -= DROP_SPEED * delta
-	if (drop.transform.position.y <= GROUND_Y):
+	if drop.transform.position.y <= GROUND_Y:
 		drop.enabled = false
 ```
 
