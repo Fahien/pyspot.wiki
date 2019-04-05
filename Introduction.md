@@ -7,9 +7,9 @@ draw();
 ```
 
 Here, the `input` function reads the user inputs, the `update` function handles the business rules, and `draw` renders everything to screen.
-Most of the times we want to modify the behaviour of our objects, but we do not want to change and recompile C++ code everytime this happens. The best solution would be attaching a script, runnable at runtime, to our objects. In order to do that we will need to load the scripts and feed them to a Python interpreter.
+Most of the times, during the development process, we want to modify the behaviour of our objects, but we do not want to change and recompile C++ code everytime this happens. The best solution would be attaching a script, runnable at runtime, to our objects. In order to do that, we will need to load the scripts and feed them to a Python interpreter.
 
-We can create a python interpreter simply by instantiating the `pyspot::Interpreter` class, which by default will add the `<cwd>/script/` folder to its path:
+We can create a python interpreter simply by instantiating the `pyspot::Interpreter` class, which by default will add the `<cwd>/script/` folder to its include paths:
 
 ```c
 #include <pyspot/Interpreter.h>
