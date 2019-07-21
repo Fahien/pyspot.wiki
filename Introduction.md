@@ -36,7 +36,7 @@ We can import it as a python module just by instantiating a `pyspot::Module`, th
 
 ```c++
 pst::Module hello { "hello" };
-pst::Object result { hello.Invoke( "say_hello" ) };
+pst::Object result { hello.call( "say_hello" ) };
 ```
 
 Cool, isn’t it?
@@ -48,7 +48,7 @@ so, in this specific case, we need to construct a tuple containing a single pyth
 ```c
 pst::String name { "Amrik" };
 pst::Tuple args { name };
-pst::Object result { hello.Invoke( "say_hello_to", args ) };
+pst::Object result { hello.call( "say_hello_to", args ) };
 ```
 
 As you may already have noticed, the return type of a python function is a `pyspot::Object` (aka python object handle). It is up to you to know the exact type returned by a specific python method, and reinterpret the result in the right way.
