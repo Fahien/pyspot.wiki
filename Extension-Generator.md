@@ -1,3 +1,5 @@
+> Deprecated! You can generate an extension using a simple annotation with [Pywrap](https://github.com/Fahien/pywrap)!
+
 We can use the *PySpot extension generator* to create *extensions*. For extension, I mean a Python module, implemented in C/C++, that we could import in our scripts. Looking again at the example in the [introduction](https://github.com/Fahien/pyspot/wiki/Introduction), the extension name would be *sunspot*, and it should contain definitions for an *entity* class (the drop), containing a *transform*, with a *position*. Here is how we can define it.
 
 ```
