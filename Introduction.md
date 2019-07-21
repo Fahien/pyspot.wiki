@@ -76,5 +76,5 @@ def update( drop, delta ):
 
 Here, `drop` and `delta` represent objects passed from our engine, but Python accepts only python objects as function arguments, so we must create our custom python modules, actually implemented with C/C++ code. We will need modules for components, entities, and every part of the engine we want to expose as API for the scripts. Oh my gosh, this sounds like a ton of work.
 
-Hang loose! PySpot has some super cool scripts which can generate these classes for you from simple json descriptions.
-Go on, [generate your extension](https://github.com/Fahien/pyspot/wiki/Extension-Generator)!
+Hang loose! There is an extremely powerful tool which can generate an extension by just annotating your code!
+Go on, check out [Pywrap](https://github.com/Fahien/pywrap)!
